@@ -1,0 +1,11 @@
+dev:
+    combine_api_name: "mock"
+    host: "http://127.0.0.1:5000"
+
+uat:
+    combine_api_name: "combine-model"
+    host: ""
+
+prod:
+    combine_api_name: ""
+    host: ""

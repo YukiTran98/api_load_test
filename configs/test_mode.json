@@ -1,0 +1,20 @@
+{
+    "stress":[
+        {"duration": 30, "users": 20, "spawn-rate": 1},
+        {"duration": 60, "users": 50, "spawn-rate": 1},
+        {"duration": 120, "users": 100, "spawn-rate": 5},
+        {"duration": 180, "users": 200, "spawn-rate": 5},
+        {"duration": 240, "users": 500, "spawn-rate": 10},
+        {"duration": 300, "users": 700, "spawn-rate": 10},
+        {"duration": 120, "users": 1000, "spawn-rate": 20}
+    ],
+    "spike":[
+        {"duration": 100, "users": 50, "spawn-rate": 1},
+        {"duration": 100, "users": 500, "spawn-rate": 20},
+        {"duration": 200, "users": 500, "spawn-rate": 1},
+        {"duration": 60, "users": 100, "spawn-rate": 2},
+        {"duration": 60, "users": 20, "spawn-rate": 1}
+    ],
+    "soak":[
+        {"duration": 600, "users": 200, "spawn-rate": 2}
+]}
