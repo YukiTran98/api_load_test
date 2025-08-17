@@ -5,14 +5,14 @@ from flask import Flask, jsonify, request
 
 app = Flask(__name__)
 
-@app.route('/api/data', methods=['GET'])
+@app.route('/mock/data', methods=['GET'])
 def health_check():
     """
     Health check endpoint to ensure the API is running.
     """
     return jsonify({"status": "ok"}), 200
 
-@app.route('/api/model-score', methods=['POST'])
+@app.route('/mock/model-score', methods=['POST'])
 def model_score():
     return jsonify({"score": 0.95}), 200
 

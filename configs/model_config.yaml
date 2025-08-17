@@ -1,0 +1,9 @@
+# config for model picker
+
+- product_id: ['1234']
+  partner_code: ['BASIC_1']
+  model_type: ['cic']
+
+- product_id: ['2345']
+  partner_code: ['BASIC_2']
+  model_type: ['cic_no_loan', 'non_cic']
